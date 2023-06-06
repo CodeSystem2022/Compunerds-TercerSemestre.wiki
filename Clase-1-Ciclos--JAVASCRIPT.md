@@ -17,9 +17,6 @@ while (i < 5) {
 
 ## Ciclo for 
 El ciclo for es una estructura de repetición en JavaScript que permite ejecutar un bloque de código un número determinado de veces. Se compone de tres partes principales: la inicialización, la condición y la expresión de iteración.
-## Ciclo do-while:
-El ciclo do-while también se ejecuta mientras una condición especificada sea verdadera, pero a diferencia del ciclo while, se asegura de que el bloque de código se ejecute al menos una vez antes de verificar la condición.
-
 `const arr = [1, 2, 3, 4, 5];
 
 for (let i = 0; i < arr.length; i++) {
@@ -28,6 +25,7 @@ for (let i = 0; i < arr.length; i++) {
 
 }
 `
+
 
 ## Ciclo for...of:
 El ciclo for...of se utiliza para iterar sobre elementos iterables, como arreglos o cadenas de texto.
@@ -42,6 +40,7 @@ for (let element of arr) {
 
 ## Ciclo do while
 El ciclo do-while es una estructura de repetición en JavaScript que se ejecuta al menos una vez antes de verificar una condición. Después de la primera ejecución, se verifica la condición y, si es verdadera, el ciclo se repite. Si la condición es falsa, el ciclo se detiene y se continúa con el código después del ciclo do-while.
+
 `let i = 0;
 
 do {
