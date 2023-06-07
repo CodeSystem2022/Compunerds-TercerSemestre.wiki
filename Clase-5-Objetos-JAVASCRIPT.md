@@ -28,6 +28,7 @@ El método get se utiliza para definir el comportamiento al acceder a una propie
 };`
 
 console.log(persona.nombreCompleto); // "Juan Pérez"
+
 En el ejemplo anterior, hemos definido un método get llamado nombreCompleto dentro del objeto persona. Al acceder a persona.nombreCompleto, se ejecuta la función asociada y se devuelve el resultado.
 
 Método set:
